@@ -1,0 +1,278 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Dec 11 15:33:07 2026
+# Process ID         : 10460
+# Current directory  : C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.runs/synth_1
+# Command line       : vivado.exe -log FIFO_synth_top_16x16.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIFO_synth_top_16x16.tcl
+# Log file           : C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.runs/synth_1/FIFO_synth_top_16x16.vds
+# Journal file       : C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.runs/synth_1\vivado.jou
+# Running On         : SOFTWARE
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 12578 MB
+# Swap memory        : 9663 MB
+# Total Virtual      : 22242 MB
+# Available Virtual  : 6882 MB
+#-----------------------------------------------------------
+source FIFO_synth_top_16x16.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 529.820 ; gain = 218.723
+Command: read_checkpoint -auto_incremental -incremental {C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/utils_1/imports/synth_1/FIFO.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/utils_1/imports/synth_1/FIFO.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top FIFO_synth_top_16x16 -part xc7a200tfbg676-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Device 21-403] Loading part xc7a200tfbg676-2
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 23040
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1313.852 ; gain = 543.762
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'FIFO_synth_top_16x16' [C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/sources_1/new/FIFO_synth_top_16x16.v:6]
+INFO: [Synth 8-6157] synthesizing module 'FIFO' [C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/sources_1/imports/Desktop/FIFO.v:23]
+	Parameter data_width bound to: 16 - type: integer 
+	Parameter fifo_width bound to: 16 - type: integer 
+	Parameter ALMOST_FULL_THRESHOLD bound to: 14 - type: integer 
+	Parameter ALMOST_EMPTY_THRESHOLD bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'FIFO' (0#1) [C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/sources_1/imports/Desktop/FIFO.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'FIFO_synth_top_16x16' (0#1) [C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/sources_1/new/FIFO_synth_top_16x16.v:6]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1430.684 ; gain = 660.594
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1430.684 ; gain = 660.594
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1430.684 ; gain = 660.594
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1430.684 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/constrs_1/new/fifo_timing.xdc]
+Finished Parsing XDC File [C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/constrs_1/new/fifo_timing.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1499.793 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1499.793 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1499.793 ; gain = 729.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tfbg676-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1499.793 ; gain = 729.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1499.793 ; gain = 729.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 1499.793 ; gain = 729.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
++---Registers : 
+	               16 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
++---RAMs : 
+	              256 Bit	(16 X 16 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input    5 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1499.793 ; gain = 729.703
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------------+----------------------+-----------+----------------------+-------------+
+|Module Name          | RTL Object           | Inference | Size (Depth x Width) | Primitives  | 
++---------------------+----------------------+-----------+----------------------+-------------+
+|FIFO_synth_top_16x16 | fifo_inst/memory_reg | Implied   | 16 x 16              | RAM32M x 3  | 
++---------------------+----------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1636.750 ; gain = 866.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1666.566 ; gain = 896.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++---------------------+----------------------+-----------+----------------------+-------------+
+|Module Name          | RTL Object           | Inference | Size (Depth x Width) | Primitives  | 
++---------------------+----------------------+-----------+----------------------+-------------+
+|FIFO_synth_top_16x16 | fifo_inst/memory_reg | Implied   | 16 x 16              | RAM32M x 3  | 
++---------------------+----------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1666.566 ; gain = 896.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |LUT1   |     2|
+|3     |LUT2   |     5|
+|4     |LUT3   |     6|
+|5     |LUT4   |     5|
+|6     |LUT5   |     5|
+|7     |LUT6   |     4|
+|8     |RAM32M |     3|
+|9     |FDRE   |    33|
+|10    |IBUF   |    20|
+|11    |OBUF   |    20|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:22 . Memory (MB): peak = 1896.496 ; gain = 1057.297
+Synthesis Optimization Complete : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1896.496 ; gain = 1126.406
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1900.961 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1908.059 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 3 instances
+
+Synth Design complete | Checksum: 31405709
+INFO: [Common 17-83] Releasing license: Synthesis
+24 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:39 . Memory (MB): peak = 1908.059 ; gain = 1373.156
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1908.059 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.runs/synth_1/FIFO_synth_top_16x16.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file FIFO_synth_top_16x16_utilization_synth.rpt -pb FIFO_synth_top_16x16_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 11 15:34:04 2026...

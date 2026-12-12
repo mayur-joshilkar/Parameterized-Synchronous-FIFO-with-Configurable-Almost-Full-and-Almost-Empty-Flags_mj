@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+PASS: Reset flags.
+---- Directed fill to full ----
+---- Directed drain to empty ----
+---- Randomized testing: 1000 cycles ----
+----------------------------------------
+Randomized verification finished.
+Accepted writes = 539
+Accepted reads  = 536
+Remaining model occupancy = 3
+========== ALL RANDOMIZED FIFO TESTS PASSED ==========
+$finish called at time : 10710 ns : File "C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/sim_1/imports/Desktop/fifo_randomized_tb.v" Line 142

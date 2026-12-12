@@ -1,0 +1,145 @@
+Time resolution is 1 ps
+Time=0 | reset=1 | wr_en=0 | rd_en=0 | data_in=00 | data_out=xx | full=x | empty=x | almost_full=x | almost_empty=x
+Time=5000 | reset=1 | wr_en=0 | rd_en=0 | data_in=00 | data_out=00 | full=0 | empty=1 | almost_full=0 | almost_empty=1
+Time=20000 | reset=0 | wr_en=0 | rd_en=0 | data_in=00 | data_out=00 | full=0 | empty=1 | almost_full=0 | almost_empty=1
+PASS: Reset flags are correct.
+Time=30000 | reset=0 | wr_en=1 | rd_en=0 | data_in=10 | data_out=00 | full=0 | empty=1 | almost_full=0 | almost_empty=1
+Time=35000 | reset=0 | wr_en=1 | rd_en=0 | data_in=10 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=40000 | reset=0 | wr_en=1 | rd_en=0 | data_in=11 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=50000 | reset=0 | wr_en=1 | rd_en=0 | data_in=12 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=60000 | reset=0 | wr_en=1 | rd_en=0 | data_in=13 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=70000 | reset=0 | wr_en=1 | rd_en=0 | data_in=14 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=75000 | reset=0 | wr_en=1 | rd_en=0 | data_in=14 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=80000 | reset=0 | wr_en=1 | rd_en=0 | data_in=15 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=90000 | reset=0 | wr_en=1 | rd_en=0 | data_in=16 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=100000 | reset=0 | wr_en=1 | rd_en=0 | data_in=17 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=110000 | reset=0 | wr_en=1 | rd_en=0 | data_in=18 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=120000 | reset=0 | wr_en=1 | rd_en=0 | data_in=19 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=130000 | reset=0 | wr_en=1 | rd_en=0 | data_in=1a | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=140000 | reset=0 | wr_en=1 | rd_en=0 | data_in=1b | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=150000 | reset=0 | wr_en=1 | rd_en=0 | data_in=1c | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=160000 | reset=0 | wr_en=1 | rd_en=0 | data_in=1d | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=170000 | reset=0 | wr_en=1 | rd_en=0 | data_in=1e | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=180000 | reset=0 | wr_en=1 | rd_en=0 | data_in=1f | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=190000 | reset=0 | wr_en=1 | rd_en=0 | data_in=20 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=200000 | reset=0 | wr_en=1 | rd_en=0 | data_in=21 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=210000 | reset=0 | wr_en=1 | rd_en=0 | data_in=22 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=220000 | reset=0 | wr_en=1 | rd_en=0 | data_in=23 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=230000 | reset=0 | wr_en=1 | rd_en=0 | data_in=24 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=240000 | reset=0 | wr_en=1 | rd_en=0 | data_in=25 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=250000 | reset=0 | wr_en=1 | rd_en=0 | data_in=26 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=260000 | reset=0 | wr_en=1 | rd_en=0 | data_in=27 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=270000 | reset=0 | wr_en=1 | rd_en=0 | data_in=28 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=280000 | reset=0 | wr_en=1 | rd_en=0 | data_in=29 | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=290000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2a | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=300000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2b | data_out=00 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+Time=305000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2b | data_out=00 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+Time=310000 | reset=0 | wr_en=0 | rd_en=0 | data_in=2b | data_out=00 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+PASS: Almost-Full flag is correct.
+Time=320000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2c | data_out=00 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+Time=330000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2d | data_out=00 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+Time=340000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2e | data_out=00 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+Time=350000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2f | data_out=00 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+Time=355000 | reset=0 | wr_en=1 | rd_en=0 | data_in=2f | data_out=00 | full=1 | empty=0 | almost_full=1 | almost_empty=0
+Time=360000 | reset=0 | wr_en=0 | rd_en=0 | data_in=2f | data_out=00 | full=1 | empty=0 | almost_full=1 | almost_empty=0
+PASS: Full flag is correct.
+Time=370000 | reset=0 | wr_en=1 | rd_en=0 | data_in=ff | data_out=00 | full=1 | empty=0 | almost_full=1 | almost_empty=0
+INFO: Write attempted while FIFO is FULL.
+Time=380000 | reset=0 | wr_en=0 | rd_en=0 | data_in=ff | data_out=00 | full=1 | empty=0 | almost_full=1 | almost_empty=0
+PASS: Overflow protection is correct.
+Time=390000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=00 | full=1 | empty=0 | almost_full=1 | almost_empty=0
+Time=395000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=10 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+PASS: Data correct. Expected=00000010, Got=10
+Time=405000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=11 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+PASS: Data correct. Expected=00000011, Got=11
+Time=415000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=12 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+PASS: Data correct. Expected=00000012, Got=12
+Time=425000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=13 | full=0 | empty=0 | almost_full=1 | almost_empty=0
+PASS: Data correct. Expected=00000013, Got=13
+Time=435000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=14 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000014, Got=14
+Time=445000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=15 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000015, Got=15
+Time=455000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=16 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000016, Got=16
+Time=465000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=17 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000017, Got=17
+Time=475000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=18 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000018, Got=18
+Time=485000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=19 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000019, Got=19
+Time=495000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=1a | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=0000001a, Got=1a
+Time=505000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=1b | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=0000001b, Got=1b
+Time=515000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=1c | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=0000001c, Got=1c
+Time=525000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=1d | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=0000001d, Got=1d
+Time=535000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=1e | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=0000001e, Got=1e
+Time=545000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=1f | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=0000001f, Got=1f
+Time=555000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=20 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000020, Got=20
+Time=565000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=21 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000021, Got=21
+Time=575000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=22 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000022, Got=22
+Time=585000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=23 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000023, Got=23
+Time=595000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=24 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000024, Got=24
+Time=605000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=25 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000025, Got=25
+Time=615000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=26 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000026, Got=26
+Time=625000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=27 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000027, Got=27
+Time=635000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=28 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000028, Got=28
+Time=645000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=29 | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=00000029, Got=29
+Time=655000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2a | full=0 | empty=0 | almost_full=0 | almost_empty=0
+PASS: Data correct. Expected=0000002a, Got=2a
+Time=665000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2b | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Data correct. Expected=0000002b, Got=2b
+Time=670000 | reset=0 | wr_en=0 | rd_en=0 | data_in=ff | data_out=2b | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Almost-Empty flag is correct.
+Time=680000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2b | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=685000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2c | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Data correct. Expected=0000002c, Got=2c
+Time=695000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2d | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Data correct. Expected=0000002d, Got=2d
+Time=705000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2e | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Data correct. Expected=0000002e, Got=2e
+Time=715000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2f | full=0 | empty=1 | almost_full=0 | almost_empty=1
+PASS: Data correct. Expected=0000002f, Got=2f
+Time=720000 | reset=0 | wr_en=0 | rd_en=0 | data_in=ff | data_out=2f | full=0 | empty=1 | almost_full=0 | almost_empty=1
+PASS: Empty flag is correct.
+Time=730000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=2f | full=0 | empty=1 | almost_full=0 | almost_empty=1
+INFO: Read attempted while FIFO is EMPTY.
+Time=740000 | reset=0 | wr_en=0 | rd_en=0 | data_in=ff | data_out=2f | full=0 | empty=1 | almost_full=0 | almost_empty=1
+PASS: Underflow protection is correct.
+Time=750000 | reset=0 | wr_en=1 | rd_en=0 | data_in=a0 | data_out=2f | full=0 | empty=1 | almost_full=0 | almost_empty=1
+Time=755000 | reset=0 | wr_en=1 | rd_en=0 | data_in=a0 | data_out=2f | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=760000 | reset=0 | wr_en=1 | rd_en=0 | data_in=a1 | data_out=2f | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=770000 | reset=0 | wr_en=1 | rd_en=0 | data_in=a2 | data_out=2f | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=780000 | reset=0 | wr_en=1 | rd_en=0 | data_in=a3 | data_out=2f | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=790000 | reset=0 | wr_en=0 | rd_en=0 | data_in=a3 | data_out=2f | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=800000 | reset=0 | wr_en=1 | rd_en=1 | data_in=ff | data_out=2f | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=805000 | reset=0 | wr_en=1 | rd_en=1 | data_in=ff | data_out=a0 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=810000 | reset=0 | wr_en=0 | rd_en=0 | data_in=ff | data_out=a0 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Simultaneous read data is correct.
+Time=820000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=a0 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+Time=825000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=a1 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Remaining FIFO data is correct. Got=a1
+Time=835000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=a2 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Remaining FIFO data is correct. Got=a2
+Time=845000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=a3 | full=0 | empty=0 | almost_full=0 | almost_empty=1
+PASS: Remaining FIFO data is correct. Got=a3
+Time=855000 | reset=0 | wr_en=0 | rd_en=1 | data_in=ff | data_out=ff | full=0 | empty=1 | almost_full=0 | almost_empty=1
+PASS: Remaining FIFO data is correct. Got=ff
+Time=860000 | reset=0 | wr_en=0 | rd_en=0 | data_in=ff | data_out=ff | full=0 | empty=1 | almost_full=0 | almost_empty=1
+PASS: FIFO is empty after final read.
+$finish called at time : 871 ns : File "C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/sim_1/imports/Desktop/fifo_testbench_8x32.v" Line 261

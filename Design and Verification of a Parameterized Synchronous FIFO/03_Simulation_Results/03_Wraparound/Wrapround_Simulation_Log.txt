@@ -1,0 +1,134 @@
+Time resolution is 1 ps
+T=0 reset=1 wr=0 rd=0 din=0000 dout=xxxx full=x empty=x AF=x AE=x
+T=5000 reset=1 wr=0 rd=0 din=0000 dout=0000 full=0 empty=1 AF=0 AE=1
+T=20000 reset=0 wr=0 rd=0 din=0000 dout=0000 full=0 empty=1 AF=0 AE=1
+PASS: Reset status.
+---- PHASE 1: Fill FIFO; write pointer wraps ----
+T=40000 reset=0 wr=1 rd=0 din=1000 dout=0000 full=0 empty=1 AF=0 AE=1
+T=45000 reset=0 wr=1 rd=0 din=1000 dout=0000 full=0 empty=0 AF=0 AE=1
+T=50000 reset=0 wr=1 rd=0 din=1001 dout=0000 full=0 empty=0 AF=0 AE=1
+T=60000 reset=0 wr=1 rd=0 din=1002 dout=0000 full=0 empty=0 AF=0 AE=1
+T=70000 reset=0 wr=1 rd=0 din=1003 dout=0000 full=0 empty=0 AF=0 AE=1
+T=80000 reset=0 wr=1 rd=0 din=1004 dout=0000 full=0 empty=0 AF=0 AE=1
+T=85000 reset=0 wr=1 rd=0 din=1004 dout=0000 full=0 empty=0 AF=0 AE=0
+T=90000 reset=0 wr=1 rd=0 din=1005 dout=0000 full=0 empty=0 AF=0 AE=0
+T=100000 reset=0 wr=1 rd=0 din=1006 dout=0000 full=0 empty=0 AF=0 AE=0
+T=110000 reset=0 wr=1 rd=0 din=1007 dout=0000 full=0 empty=0 AF=0 AE=0
+T=120000 reset=0 wr=1 rd=0 din=1008 dout=0000 full=0 empty=0 AF=0 AE=0
+T=130000 reset=0 wr=1 rd=0 din=1009 dout=0000 full=0 empty=0 AF=0 AE=0
+T=140000 reset=0 wr=1 rd=0 din=100a dout=0000 full=0 empty=0 AF=0 AE=0
+T=150000 reset=0 wr=1 rd=0 din=100b dout=0000 full=0 empty=0 AF=0 AE=0
+T=160000 reset=0 wr=1 rd=0 din=100c dout=0000 full=0 empty=0 AF=0 AE=0
+T=170000 reset=0 wr=1 rd=0 din=100d dout=0000 full=0 empty=0 AF=0 AE=0
+T=180000 reset=0 wr=1 rd=0 din=100e dout=0000 full=0 empty=0 AF=0 AE=0
+T=190000 reset=0 wr=1 rd=0 din=100f dout=0000 full=0 empty=0 AF=0 AE=0
+T=200000 reset=0 wr=1 rd=0 din=1010 dout=0000 full=0 empty=0 AF=0 AE=0
+T=210000 reset=0 wr=1 rd=0 din=1011 dout=0000 full=0 empty=0 AF=0 AE=0
+T=220000 reset=0 wr=1 rd=0 din=1012 dout=0000 full=0 empty=0 AF=0 AE=0
+T=230000 reset=0 wr=1 rd=0 din=1013 dout=0000 full=0 empty=0 AF=0 AE=0
+T=240000 reset=0 wr=1 rd=0 din=1014 dout=0000 full=0 empty=0 AF=0 AE=0
+T=250000 reset=0 wr=1 rd=0 din=1015 dout=0000 full=0 empty=0 AF=0 AE=0
+T=260000 reset=0 wr=1 rd=0 din=1016 dout=0000 full=0 empty=0 AF=0 AE=0
+T=270000 reset=0 wr=1 rd=0 din=1017 dout=0000 full=0 empty=0 AF=0 AE=0
+T=280000 reset=0 wr=1 rd=0 din=1018 dout=0000 full=0 empty=0 AF=0 AE=0
+T=290000 reset=0 wr=1 rd=0 din=1019 dout=0000 full=0 empty=0 AF=0 AE=0
+T=300000 reset=0 wr=1 rd=0 din=101a dout=0000 full=0 empty=0 AF=0 AE=0
+T=310000 reset=0 wr=1 rd=0 din=101b dout=0000 full=0 empty=0 AF=0 AE=0
+T=315000 reset=0 wr=1 rd=0 din=101b dout=0000 full=0 empty=0 AF=1 AE=0
+T=320000 reset=0 wr=1 rd=0 din=101c dout=0000 full=0 empty=0 AF=1 AE=0
+T=330000 reset=0 wr=1 rd=0 din=101d dout=0000 full=0 empty=0 AF=1 AE=0
+T=340000 reset=0 wr=1 rd=0 din=101e dout=0000 full=0 empty=0 AF=1 AE=0
+T=350000 reset=0 wr=1 rd=0 din=101f dout=0000 full=0 empty=0 AF=1 AE=0
+T=355000 reset=0 wr=1 rd=0 din=101f dout=0000 full=1 empty=0 AF=1 AE=0
+T=360000 reset=0 wr=0 rd=0 din=101f dout=0000 full=1 empty=0 AF=1 AE=0
+PASS: FIFO full; write pointer has completed one wrap.
+---- PHASE 2: Read 20 words ----
+T=370000 reset=0 wr=0 rd=1 din=101f dout=0000 full=1 empty=0 AF=1 AE=0
+T=375000 reset=0 wr=0 rd=1 din=101f dout=1000 full=0 empty=0 AF=1 AE=0
+T=385000 reset=0 wr=0 rd=1 din=101f dout=1001 full=0 empty=0 AF=1 AE=0
+T=395000 reset=0 wr=0 rd=1 din=101f dout=1002 full=0 empty=0 AF=1 AE=0
+T=405000 reset=0 wr=0 rd=1 din=101f dout=1003 full=0 empty=0 AF=1 AE=0
+T=415000 reset=0 wr=0 rd=1 din=101f dout=1004 full=0 empty=0 AF=0 AE=0
+T=425000 reset=0 wr=0 rd=1 din=101f dout=1005 full=0 empty=0 AF=0 AE=0
+T=435000 reset=0 wr=0 rd=1 din=101f dout=1006 full=0 empty=0 AF=0 AE=0
+T=445000 reset=0 wr=0 rd=1 din=101f dout=1007 full=0 empty=0 AF=0 AE=0
+T=455000 reset=0 wr=0 rd=1 din=101f dout=1008 full=0 empty=0 AF=0 AE=0
+T=465000 reset=0 wr=0 rd=1 din=101f dout=1009 full=0 empty=0 AF=0 AE=0
+T=475000 reset=0 wr=0 rd=1 din=101f dout=100a full=0 empty=0 AF=0 AE=0
+T=485000 reset=0 wr=0 rd=1 din=101f dout=100b full=0 empty=0 AF=0 AE=0
+T=495000 reset=0 wr=0 rd=1 din=101f dout=100c full=0 empty=0 AF=0 AE=0
+T=505000 reset=0 wr=0 rd=1 din=101f dout=100d full=0 empty=0 AF=0 AE=0
+T=515000 reset=0 wr=0 rd=1 din=101f dout=100e full=0 empty=0 AF=0 AE=0
+T=525000 reset=0 wr=0 rd=1 din=101f dout=100f full=0 empty=0 AF=0 AE=0
+T=535000 reset=0 wr=0 rd=1 din=101f dout=1010 full=0 empty=0 AF=0 AE=0
+T=545000 reset=0 wr=0 rd=1 din=101f dout=1011 full=0 empty=0 AF=0 AE=0
+T=555000 reset=0 wr=0 rd=1 din=101f dout=1012 full=0 empty=0 AF=0 AE=0
+T=565000 reset=0 wr=0 rd=1 din=101f dout=1013 full=0 empty=0 AF=0 AE=0
+T=570000 reset=0 wr=0 rd=0 din=101f dout=1013 full=0 empty=0 AF=0 AE=0
+PASS: 12 old words remain; read pointer is at index 20.
+---- PHASE 3: Write 20 new words across wrapped locations ----
+T=580000 reset=0 wr=1 rd=0 din=a000 dout=1013 full=0 empty=0 AF=0 AE=0
+T=590000 reset=0 wr=1 rd=0 din=a001 dout=1013 full=0 empty=0 AF=0 AE=0
+T=600000 reset=0 wr=1 rd=0 din=a002 dout=1013 full=0 empty=0 AF=0 AE=0
+T=610000 reset=0 wr=1 rd=0 din=a003 dout=1013 full=0 empty=0 AF=0 AE=0
+T=620000 reset=0 wr=1 rd=0 din=a004 dout=1013 full=0 empty=0 AF=0 AE=0
+T=630000 reset=0 wr=1 rd=0 din=a005 dout=1013 full=0 empty=0 AF=0 AE=0
+T=640000 reset=0 wr=1 rd=0 din=a006 dout=1013 full=0 empty=0 AF=0 AE=0
+T=650000 reset=0 wr=1 rd=0 din=a007 dout=1013 full=0 empty=0 AF=0 AE=0
+T=660000 reset=0 wr=1 rd=0 din=a008 dout=1013 full=0 empty=0 AF=0 AE=0
+T=670000 reset=0 wr=1 rd=0 din=a009 dout=1013 full=0 empty=0 AF=0 AE=0
+T=680000 reset=0 wr=1 rd=0 din=a00a dout=1013 full=0 empty=0 AF=0 AE=0
+T=690000 reset=0 wr=1 rd=0 din=a00b dout=1013 full=0 empty=0 AF=0 AE=0
+T=700000 reset=0 wr=1 rd=0 din=a00c dout=1013 full=0 empty=0 AF=0 AE=0
+T=710000 reset=0 wr=1 rd=0 din=a00d dout=1013 full=0 empty=0 AF=0 AE=0
+T=720000 reset=0 wr=1 rd=0 din=a00e dout=1013 full=0 empty=0 AF=0 AE=0
+T=730000 reset=0 wr=1 rd=0 din=a00f dout=1013 full=0 empty=0 AF=0 AE=0
+T=735000 reset=0 wr=1 rd=0 din=a00f dout=1013 full=0 empty=0 AF=1 AE=0
+T=740000 reset=0 wr=1 rd=0 din=a010 dout=1013 full=0 empty=0 AF=1 AE=0
+T=750000 reset=0 wr=1 rd=0 din=a011 dout=1013 full=0 empty=0 AF=1 AE=0
+T=760000 reset=0 wr=1 rd=0 din=a012 dout=1013 full=0 empty=0 AF=1 AE=0
+T=770000 reset=0 wr=1 rd=0 din=a013 dout=1013 full=0 empty=0 AF=1 AE=0
+T=775000 reset=0 wr=1 rd=0 din=a013 dout=1013 full=1 empty=0 AF=1 AE=0
+T=780000 reset=0 wr=0 rd=0 din=a013 dout=1013 full=1 empty=0 AF=1 AE=0
+PASS: FIFO refilled to 32; write pointer wrapped and reused freed slots.
+---- PHASE 4: Verify FIFO ordering after pointer wraparound ----
+T=790000 reset=0 wr=0 rd=1 din=a013 dout=1013 full=1 empty=0 AF=1 AE=0
+T=795000 reset=0 wr=0 rd=1 din=a013 dout=1014 full=0 empty=0 AF=1 AE=0
+T=805000 reset=0 wr=0 rd=1 din=a013 dout=1015 full=0 empty=0 AF=1 AE=0
+T=815000 reset=0 wr=0 rd=1 din=a013 dout=1016 full=0 empty=0 AF=1 AE=0
+T=825000 reset=0 wr=0 rd=1 din=a013 dout=1017 full=0 empty=0 AF=1 AE=0
+T=835000 reset=0 wr=0 rd=1 din=a013 dout=1018 full=0 empty=0 AF=0 AE=0
+T=845000 reset=0 wr=0 rd=1 din=a013 dout=1019 full=0 empty=0 AF=0 AE=0
+T=855000 reset=0 wr=0 rd=1 din=a013 dout=101a full=0 empty=0 AF=0 AE=0
+T=865000 reset=0 wr=0 rd=1 din=a013 dout=101b full=0 empty=0 AF=0 AE=0
+T=875000 reset=0 wr=0 rd=1 din=a013 dout=101c full=0 empty=0 AF=0 AE=0
+T=885000 reset=0 wr=0 rd=1 din=a013 dout=101d full=0 empty=0 AF=0 AE=0
+T=895000 reset=0 wr=0 rd=1 din=a013 dout=101e full=0 empty=0 AF=0 AE=0
+T=905000 reset=0 wr=0 rd=1 din=a013 dout=101f full=0 empty=0 AF=0 AE=0
+T=915000 reset=0 wr=0 rd=1 din=a013 dout=a000 full=0 empty=0 AF=0 AE=0
+T=925000 reset=0 wr=0 rd=1 din=a013 dout=a001 full=0 empty=0 AF=0 AE=0
+T=935000 reset=0 wr=0 rd=1 din=a013 dout=a002 full=0 empty=0 AF=0 AE=0
+T=945000 reset=0 wr=0 rd=1 din=a013 dout=a003 full=0 empty=0 AF=0 AE=0
+T=955000 reset=0 wr=0 rd=1 din=a013 dout=a004 full=0 empty=0 AF=0 AE=0
+T=965000 reset=0 wr=0 rd=1 din=a013 dout=a005 full=0 empty=0 AF=0 AE=0
+T=975000 reset=0 wr=0 rd=1 din=a013 dout=a006 full=0 empty=0 AF=0 AE=0
+T=985000 reset=0 wr=0 rd=1 din=a013 dout=a007 full=0 empty=0 AF=0 AE=0
+T=995000 reset=0 wr=0 rd=1 din=a013 dout=a008 full=0 empty=0 AF=0 AE=0
+T=1005000 reset=0 wr=0 rd=1 din=a013 dout=a009 full=0 empty=0 AF=0 AE=0
+T=1015000 reset=0 wr=0 rd=1 din=a013 dout=a00a full=0 empty=0 AF=0 AE=0
+T=1025000 reset=0 wr=0 rd=1 din=a013 dout=a00b full=0 empty=0 AF=0 AE=0
+T=1035000 reset=0 wr=0 rd=1 din=a013 dout=a00c full=0 empty=0 AF=0 AE=0
+T=1045000 reset=0 wr=0 rd=1 din=a013 dout=a00d full=0 empty=0 AF=0 AE=0
+T=1055000 reset=0 wr=0 rd=1 din=a013 dout=a00e full=0 empty=0 AF=0 AE=0
+T=1065000 reset=0 wr=0 rd=1 din=a013 dout=a00f full=0 empty=0 AF=0 AE=1
+T=1070000 reset=0 wr=0 rd=0 din=a013 dout=a00f full=0 empty=0 AF=0 AE=1
+PASS: Almost-empty asserted with 4 words remaining.
+T=1080000 reset=0 wr=0 rd=1 din=a013 dout=a00f full=0 empty=0 AF=0 AE=1
+T=1085000 reset=0 wr=0 rd=1 din=a013 dout=a010 full=0 empty=0 AF=0 AE=1
+T=1095000 reset=0 wr=0 rd=1 din=a013 dout=a011 full=0 empty=0 AF=0 AE=1
+T=1105000 reset=0 wr=0 rd=1 din=a013 dout=a012 full=0 empty=0 AF=0 AE=1
+T=1115000 reset=0 wr=0 rd=1 din=a013 dout=a013 full=0 empty=1 AF=0 AE=1
+T=1120000 reset=0 wr=0 rd=0 din=a013 dout=a013 full=0 empty=1 AF=0 AE=1
+PASS: FIFO empty after all wrapped data was read.
+========== ALL WRAPAROUND TESTS PASSED ==========
+$finish called at time : 1131 ns : File "C:/Users/Mayur Joshilkar/OneDrive/Desktop/parameterized_FIFO_project_mj/parameterized_FIFO_project_mj.srcs/sim_1/imports/Desktop/fifo_testbench_wraparound.v" Line 174
