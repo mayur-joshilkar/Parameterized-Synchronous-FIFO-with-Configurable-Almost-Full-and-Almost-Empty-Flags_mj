@@ -1,0 +1,2 @@
+# Parameterized-Synchronous-FIFO-with-Configurable-Almost-Full-and-Almost-Empty-Flags_mj
+First-In First-Out (FIFO) memory is an essential component in digital systems, used for  temporary data storage and buffering between data-producing and data-consuming  modules. This project focuses on the design and verification of a Parameterized  Synchronous FIFO with Configurable Almost-Full and Almost-Empty Flags using  Verilog HDL
